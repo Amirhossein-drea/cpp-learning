@@ -1,0 +1,21 @@
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# VS Code personal settings
+.vscode/
+
+# Build directories
+build/
+cmake-build-*/
+
+# Temporary files
+*.tmp
+*.log
