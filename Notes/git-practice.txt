@@ -1,2 +1,3 @@
 I am learning Git.
 This is my first staging practice.
+Git tracks changes.
